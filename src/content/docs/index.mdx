@@ -1,0 +1,24 @@
+---
+title: UEIA Docs
+description: Browse documentation for NexoUtilities, CatenaryWizard, TunnelWizard and DialogEngine.
+sidebar:
+  attrs:
+    data-icon: home
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+import { docsUrl, spaces } from '../../docs.config.mjs';
+
+## Choose a plugin
+
+Select a plugin to open its documentation. The selector in the sidebar lets you switch plugins from any documentation page.
+
+<CardGrid>
+  {spaces.map(({ title, slug }) => <LinkCard title={title} href={docsUrl(slug)} />)}
+</CardGrid>
+
+## Documentation status
+
+:::note[Draft documentation]
+The plugin sections currently contain placeholders. Installation steps, compatibility information and configuration examples will be added when they are verified.
+:::

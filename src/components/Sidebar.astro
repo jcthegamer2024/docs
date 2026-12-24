@@ -1,0 +1,62 @@
+---
+import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import { Icon } from '@astrojs/starlight/components';
+import { docsUrl, homeSpace, spaceForPage, spaces } from '../docs.config.mjs';
+
+const current = spaceForPage(Astro.locals.starlightRoute.id);
+---
+
+<docs-space-selector>
+  <details class="space-selector">
+    <summary>
+      <span class="space-mark" aria-hidden="true">{current.shortName}</span>
+      <span class="space-name">{current.title}</span>
+      <span class="sr-only">, select a documentation space</span>
+      <Icon name="down-caret" size="0.875rem" />
+    </summary>
+    <ul class="space-options">
+      {[homeSpace, ...spaces].map((space) => (
+        <li>
+          <a href={docsUrl(space.slug)} aria-current={space === current ? 'true' : undefined}>
+            <span class="space-mark" aria-hidden="true">{space.shortName}</span>
+            {space.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </details>
+</docs-space-selector>
+<div class="docs-sidebar-nav"><DefaultSidebar /></div>
+<div class="docs-sidebar-theme"><ThemeSelect /></div>
+
+<script>
+  class DocsSpaceSelector extends HTMLElement {
+    connectedCallback() {
+      const details = this.querySelector('details')!;
+      const summary = details.querySelector('summary')!;
+
+      this.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape' || !details.open) return;
+        event.preventDefault();
+        event.stopPropagation();
+        details.open = false;
+        summary.focus();
+      });
+
+      window.addEventListener('click', (event) => {
+        if (!event.composedPath().includes(this)) details.open = false;
+      });
+
+      this.addEventListener('focusout', (event) => {
+        if (event.relatedTarget instanceof Node && !this.contains(event.relatedTarget)) details.open = false;
+      });
+
+      this.closest('sl-sidebar-pane')?.addEventListener('toggle', () => {
+        if (matchMedia('(max-width: 49.999em)').matches) details.open = false;
+      });
+    }
+  }
+
+  customElements.define('docs-space-selector', DocsSpaceSelector);
+</script>
