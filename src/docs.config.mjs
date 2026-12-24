@@ -125,6 +125,10 @@ const importedNavigation = {
       "label": "Support Styles"
     },
     {
+      "slug": "catenarywizard/model-variants",
+      "label": "Adding Wire and Pole Models"
+    },
+    {
       "slug": "catenarywizard/model-calibration",
       "label": "Model Calibration"
     },
