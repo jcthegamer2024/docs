@@ -1,6 +1,5 @@
 ---
-title: NexoUtilities
-description: Documentation for the NexoUtilities Minecraft plugin.
+title: "NexoUtilities"
 sidebar:
   attrs:
     data-icon: home
@@ -8,12 +7,26 @@ sidebar:
 
 ## Overview
 
-This is the documentation space for NexoUtilities.
+<figure><img src="/files/IyBEVpLjHteCPFQ5bW57" alt="NexoUtilities" width="96"><figcaption></figcaption></figure>
+
+NexoUtilities is an unofficial Paper addon for Nexo that reports custom block slot usage and provides optional modules.
 
 ## Getting started
 
-Use the [Getting started guide](./guides/getting-started/) for the current documentation status.
+* [Installation](./installation/)
+* [Configuration](./configuration/)
 
-:::note[Draft documentation]
-Plugin requirements and usage instructions are pending verification.
-:::
+## Modules
+
+* [Directional Blocks](./directional-blocks/)
+* [StringBlock Breaking Speed](./stringblock-breaking-speed/)
+* [JadeNexo Bridge](./jade-nexo-bridge/)
+* [BetterModel Furniture](./bettermodel-furniture/)
+* [Slab Hitboxes for Furniture](./furniture-block-hitboxes/)
+
+## Reference
+
+* [Allocation Checker](./allocation-checker/)
+* [Commands and Permissions](./commands/)
+
+[Download on Modrinth](https://modrinth.com/plugin/nexoutilities)
