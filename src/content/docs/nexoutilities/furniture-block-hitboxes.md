@@ -11,6 +11,8 @@ Use vanilla slabs to give Nexo furniture half-block collision. Bottom and top sl
 
 :::caution
 The bundled resource pack makes **all petrified oak slabs** transparent, including ordinary builds and double slabs. To keep your current slab models, set `auto_inject_pack` to `false` before enabling the module.
+
+Ensure the furniture model fully covers its transparent slab hitboxes. Petrified oak slabs can hide adjacent block faces, leaving visible gaps where the model does not cover them.
 :::
 
 ### Enable the module
