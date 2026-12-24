@@ -11,7 +11,7 @@ sidebar:
 
 ##### Client-side add-on
 
-[Jade-Nexo Addon (v1.0.0) — Download on GitHub](https://github.com/jcthegamer2024/Jade-Nexo-Addon/releases/tag/v1.0.0)
+[Jade-Nexo Addon (v1.1) — Download on GitHub](https://github.com/jcthegamer2024/Jade-Nexo-Addon/releases/latest)
 
 Jade-Nexo Addon is a client-side Fabric mod that must be installed alongside Jade in the client's `mods` folder. It uses the server-side JadeNexo Bridge provided by NexoUtilities to display Nexo custom block names and icons in Jade. The add-on does not replace Jade.
 
