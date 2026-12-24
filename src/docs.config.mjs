@@ -8,7 +8,7 @@ export const spaces = [
   { slug: 'nexoutilities', title: 'NexoUtilities', shortName: 'NU' },
   { slug: 'catenarywizard', title: 'CatenaryWizard', shortName: 'CW' },
   { slug: 'tunnelwizard', title: 'TunnelWizard', shortName: 'TW' },
-  { slug: 'dialogengine', title: 'DialogEngine', shortName: 'DE' },
+  { slug: 'dialogengine', title: 'DialogWizard', shortName: 'DW' },
 ];
 
 export const homeSpace = { slug: '', title: 'All plugins', shortName: 'PL' };

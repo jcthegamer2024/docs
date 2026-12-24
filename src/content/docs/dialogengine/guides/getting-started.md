@@ -1,6 +1,6 @@
 ---
-title: Getting started with DialogEngine
-description: The getting started documentation for DialogEngine.
+title: Getting started with DialogWizard
+description: The getting started documentation for DialogWizard.
 sidebar:
   label: Getting started
   order: 1

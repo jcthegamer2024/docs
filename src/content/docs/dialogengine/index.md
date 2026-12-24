@@ -1,6 +1,6 @@
 ---
-title: DialogEngine
-description: Documentation for the DialogEngine Minecraft plugin.
+title: DialogWizard
+description: Documentation for the DialogWizard Minecraft plugin.
 sidebar:
   attrs:
     data-icon: home
@@ -8,7 +8,7 @@ sidebar:
 
 ## Overview
 
-This is the documentation space for DialogEngine.
+This is the documentation space for DialogWizard.
 
 ## Getting started
 
