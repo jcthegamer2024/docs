@@ -1,19 +1,18 @@
 ---
-title: TunnelWizard
-description: Documentation for the TunnelWizard Minecraft plugin.
+title: "TunnelWizard"
 sidebar:
   attrs:
     data-icon: home
 ---
 
-## Overview
+TunnelWizard generates railway tunnels along TC-Coasters routes using WorldEdit or FastAsyncWorldEdit (FAWE) clipboard templates.
 
-This is the documentation space for TunnelWizard.
+Build a sample tunnel, select your route, preview the result and confirm the full edit. TunnelWizard supports single-track and shared dual-track tunnels, repeating templates, gradients and configurable clearance.
 
-## Getting started
+## Documentation
 
-Use the [Getting started guide](./guides/getting-started/) for the current documentation status.
-
-:::note[Draft documentation]
-Plugin requirements and usage instructions are pending verification.
-:::
+* [Installation and Compatibility](./installation/)
+* [Usage](./usage/)
+* [Commands and Permissions](./commands/)
+* [Configuration and Clearance](./configuration/)
+* [Limitations](./limitations/)
