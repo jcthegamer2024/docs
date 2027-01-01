@@ -5,8 +5,8 @@
   --docs-border: #3b3a43;
   --docs-strong: #f4f2f7;
   --docs-muted: #b7b3c0;
-  --docs-accent: #c2afff;
-  --docs-active: #392f52;
+  --docs-accent: #93c5fd;
+  --docs-active: #203b58;
   --docs-radius: 0.375rem;
   --docs-shell: 96rem;
   --docs-gutter: max(2rem, calc((100vw - var(--docs-shell)) / 2 + 2rem));
@@ -52,8 +52,8 @@
   --docs-border: #e5e2eb;
   --docs-strong: #211f27;
   --docs-muted: #625d6d;
-  --docs-accent: #5738ae;
-  --docs-active: #eee8fc;
+  --docs-accent: #1d5eb8;
+  --docs-active: #e5efff;
   --sl-color-gray-7: var(--docs-subtle);
 }
 
