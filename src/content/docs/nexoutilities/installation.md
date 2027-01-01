@@ -14,7 +14,7 @@ Run `/version NexoUtilities` to check the installed version and author (JC).
 
 ## Compatibility
 
-Use Paper 1.21.10 or newer with a compatible Nexo version and the Java version required by your server. BetterModel is required only for the BetterModel furniture module.
+Use Paper 1.21.10 or newer with a compatible Nexo version and the Java version required by your server. BetterModel is required only for the BetterModel furniture module. The optional [Carpentry Model Overrides](../carpentry-model-overrides/) module requires Carpentry with the relevant block type enabled.
 
 NexoUtilities 1.4 has limited server-side compatibility verification on Paper 26.4 alpha build 61 with Nexo 1.31. Client-side gameplay compatibility has not been verified for this combination.
 
