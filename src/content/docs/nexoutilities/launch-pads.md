@@ -5,7 +5,11 @@ sidebar:
     data-icon: rocket
 ---
 
-Launch pads are available in NexoUtilities 1.6 and later. Use them to create jump puzzles, bounce platforms or directional routes with Nexo furniture. Launching works server-side with vanilla clients.
+:::caution
+**Version requirement:** This module is only available in NexoUtilities 1.6 and later.
+:::
+
+Use launch pads to create jump puzzles, bounce platforms or directional routes with Nexo furniture. Launching works server-side with vanilla clients.
 
 ### Enable the module
 
