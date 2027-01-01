@@ -71,8 +71,16 @@ const importedNavigation = {
       "label": "BetterModel Furniture"
     },
     {
+      "slug": "nexoutilities/carpentry-model-overrides",
+      "label": "Carpentry Model Overrides"
+    },
+    {
       "slug": "nexoutilities/furniture-block-hitboxes",
       "label": "Slab Hitboxes for Furniture"
+    },
+    {
+      "slug": "nexoutilities/launch-pads",
+      "label": "Launch Pads"
     },
     {
       "slug": "nexoutilities/allocation-checker",
