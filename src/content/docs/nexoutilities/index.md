@@ -22,7 +22,9 @@ NexoUtilities is an unofficial Paper addon for Nexo that reports custom block sl
 * [StringBlock Breaking Speed](./stringblock-breaking-speed/)
 * [JadeNexo Bridge](./jade-nexo-bridge/)
 * [BetterModel Furniture](./bettermodel-furniture/)
+* [Carpentry Model Overrides](./carpentry-model-overrides/)
 * [Slab Hitboxes for Furniture](./furniture-block-hitboxes/)
+* [Launch Pads](./launch-pads/)
 
 ## Reference
 
