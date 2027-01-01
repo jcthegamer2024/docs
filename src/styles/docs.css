@@ -567,3 +567,11 @@ main h1#_top {
 .docs-sidebar-nav a[href$='/tunnelwizard/limitations/'], .docs-sidebar-nav a[href$='/tunnelwizard/limitations'] { --docs-page-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203%202%2021h20zM12%209v5m0%203v1%22%2F%3E%3C%2Fsvg%3E"); }
 
 .docs-sidebar-nav a[href$='/catenarywizard/model-variants/'], .docs-sidebar-nav a[href$='/catenarywizard/model-variants'] { --docs-page-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%203%209%205v9l-9%205-9-5V8zm0%209%209-4M12%2012%203%208m9%204v10%22%2F%3E%3C%2Fsvg%3E"); }
+
+/* NexoUtilities 1.6 module icons. */
+.docs-sidebar-nav a[data-icon='paintbrush'] {
+  --docs-page-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m14%206%204%204M10%2014l-1-3L19%202l3%203-9%2010-3-1zM10%2014c-4-2-7%201-7%205l-1%203c5%200%2010-1%208-8z%22%2F%3E%3C%2Fsvg%3E");
+}
+.docs-sidebar-nav a[data-icon='rocket'] {
+  --docs-page-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4.5%2016.5c-1.5%201.3-2%205-2%205s3.7-.5%205-2M12%2015l-3-3a22%2022%200%200%201%204-6c3-3%206-4%209-4%200%203-1%206-4%209a22%2022%200%200%201-6%204zM9%2012H4l3-5%206-1M12%2015v5l5-3%201-6%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%228%22%20r%3D%222%22%2F%3E%3C%2Fsvg%3E");
+}
